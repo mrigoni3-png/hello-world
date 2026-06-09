@@ -8,6 +8,6 @@ A simple Python greeting script.
 python greet.py
 ```
 
-## Fuction
+## Function
 
-The `greet(name)` fuction returns a personalised greeting string.
+The `greet(name)` function returns a personalised greeting string.
